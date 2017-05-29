@@ -31,3 +31,24 @@
         </attr>
     </declare-styleable>
 ```
+
+Example for "Sliding with lastOneFirst animation order" from the gif:
+```xml
+    <com.udevel.widgetlab.TypingIndicatorView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            app:animateFrequency="700"
+            app:animationOrder="lastOneFirst"
+            app:backgroundColor="#eaeaea"
+            app:backgroundType="rounded"
+            app:dotAnimationDuration="600"
+            app:dotAnimationType="Sliding"
+            app:dotColor="#a4a4a4"
+            app:dotCount="3"
+            app:dotHorizontalSpacing="4dp"
+            app:dotMaxCompressRatio="70%"
+            app:dotSecondColor="#6ba4a4a4"
+            app:dotSize="10dp"
+            app:showBackground="true"/>
+```

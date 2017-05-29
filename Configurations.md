@@ -32,7 +32,7 @@
     </declare-styleable>
 ```
 
-## Example for "Sliding with lastOneFirst animation order" from the gif:
+## Example for "Sliding with lastOneFirst animation order"
 ```xml
     <com.udevel.widgetlab.TypingIndicatorView
             android:layout_width="wrap_content"

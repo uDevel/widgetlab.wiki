@@ -1,4 +1,4 @@
-# Configurations
+## View attributes you can use in xml
 
 ```xml
     <declare-styleable name="TypingIndicatorView">
@@ -32,7 +32,7 @@
     </declare-styleable>
 ```
 
-Example for "Sliding with lastOneFirst animation order" from the gif:
+## Example for "Sliding with lastOneFirst animation order" from the gif:
 ```xml
     <com.udevel.widgetlab.TypingIndicatorView
             android:layout_width="wrap_content"

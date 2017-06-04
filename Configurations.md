@@ -1,5 +1,5 @@
 ## View attributes you can use in xml
-note: bouncing sliding animation type is not ready yet.
+
 ```xml
     <declare-styleable name="TypingIndicatorView">
         <attr name="dotSize" format="dimension"/>
